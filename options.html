@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Luma · 插件设置</title>
+    <link rel="stylesheet" href="options.css" />
+    <script src="shared.js" defer></script>
+    <script src="options.js" defer></script>
+  </head>
+  <body>
+    <div class="options-shell">
+      <header class="options-topbar">
+        <div class="options-brand">
+          <span class="options-logo">✦</span>
+          <span><strong>Luma</strong><small>PREFERENCES</small></span>
+        </div>
+        <span class="options-badge">本地设置</span>
+      </header>
+
+      <main class="options-layout">
+        <section class="options-card" aria-labelledby="options-title">
+          <p class="options-eyebrow">MAKE IT YOURS</p>
+          <h1 id="options-title">让 Luma 更符合你</h1>
+          <p class="options-intro">选择最顺手的搜索方式，并决定首页想看到多少记录。</p>
+
+          <form id="settings-form">
+            <div class="form-group">
+              <label for="default-engine">默认搜索引擎</label>
+              <p>在新标签页搜索框旁使用，也可以随时临时切换。</p>
+              <div class="select-wrap">
+                <select id="default-engine"></select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="history-limit">最近访问数量</label>
+                <p>首页最多显示的网页记录。</p>
+                <div class="select-wrap">
+                  <select id="history-limit"></select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="closed-limit">最近关闭数量</label>
+                <p>首页最多显示的关闭标签页。</p>
+                <div class="select-wrap">
+                  <select id="closed-limit"></select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="theme">外观主题</label>
+              <p>“跟随系统”会根据 Chrome 的外观设置自动切换。</p>
+              <div class="select-wrap">
+                <select id="theme">
+                  <option value="system">跟随系统</option>
+                  <option value="light">浅色模式</option>
+                  <option value="dark">深色模式</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-button" id="save-settings" type="submit">保存设置</button>
+              <button class="secondary-button" id="reset-settings" type="button">恢复默认</button>
+              <span class="settings-status" id="settings-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </section>
+
+        <aside class="options-note" aria-label="使用说明">
+          <span class="note-spark">✦</span>
+          <h2>一点小提示</h2>
+          <ul>
+            <li>浏览记录只读取 Chrome 的本地历史，不会上传。</li>
+            <li>最近关闭的标签页依赖 Chrome 的会话功能。</li>
+            <li>隐身窗口中的记录通常不会出现在这里。</li>
+            <li>保存后，再次打开新标签页即可生效。</li>
+          </ul>
+        </aside>
+      </main>
+
+      <footer class="options-footer">Luma · 把日常瞬间收进眼前</footer>
+    </div>
+  </body>
+</html>

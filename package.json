@@ -1,0 +1,10 @@
+{
+  "name": "luma-new-tab-home",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free Chrome new tab page with calendar, search, history and recently closed tabs.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check shared.js && node --check calendar-utils.js && node --check lunar-utils.js && node --check newtab.js && node --check options.js && node --check background.js && node --test tests/*.test.js"
+  }
+}
